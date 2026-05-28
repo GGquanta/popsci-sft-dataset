@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "基于单光子或弱相干态的 BB84 实现往往效率偏低，大量比特无法进入最终密钥。", "evidence_spans": [{"doc": "0609065v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:a64b6d0b9258cbf5"}]}

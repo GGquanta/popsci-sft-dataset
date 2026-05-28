@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "实际量子密钥分发系统易受探测器侧信道攻击；伪装态可导致探测器控制或更广泛的截获—重发策略。", "evidence_spans": [{"doc": "2210.01204v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:7886efdef71a8103"}]}

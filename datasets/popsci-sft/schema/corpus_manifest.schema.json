@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CorpusManifestEntry",
+  "type": "object",
+  "required": ["id", "title", "year", "domain", "license", "path", "lang"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "year": { "type": "integer", "minimum": 1990, "maximum": 2030 },
+    "domain": { "type": "string" },
+    "license": { "type": "string" },
+    "path": { "type": "string" },
+    "lang": { "type": "string" },
+    "doi": { "type": "string" },
+    "arxiv_id": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

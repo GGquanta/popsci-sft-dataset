@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "报道采用二氧化硅集成光学非对称马赫—曾德尔干涉仪与平衡门控光子探测器，在量子密码实验中实现超过约 150 km 的单光子干涉，条纹可见度高于约 80%。", "evidence_spans": [{"doc": "quant-ph_0403104", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:a05bb10adda08d76"}]}

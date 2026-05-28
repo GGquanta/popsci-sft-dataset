@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "连续变量量子密钥分发理论上可无条件允许安全密钥，但实际探测器不完美会引入攻击面。", "evidence_spans": [{"doc": "2605.03572v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:245083e071a19896"}]}

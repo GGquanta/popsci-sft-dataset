@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子 de Finetti 定理指出：若多体量子态在子系统置换下不变，则该态接近于独立同分布的凸组合。", "evidence_spans": [{"doc": "0809.2243v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:6de4b7d29bc0469d"}]}

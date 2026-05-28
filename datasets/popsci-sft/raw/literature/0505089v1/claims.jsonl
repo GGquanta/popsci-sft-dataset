@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "引入可信量子中继（trusted quantum relay），使多条量子密钥分发链路拼接成网络的「基本腿」。", "evidence_spans": [{"doc": "0505089v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:555557987570b7ba"}]}

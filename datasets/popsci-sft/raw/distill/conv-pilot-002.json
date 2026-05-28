@@ -1,0 +1,23 @@
+{
+  "conversation_id": "conv-pilot-002",
+  "teacher_model": "gpt-4o-pilot-example",
+  "audience_level": "public",
+  "domain": "quantum",
+  "temperature": 0.6,
+  "prompt_id": "pb-v1-013",
+  "grounded_material": "datasets/popsci-sft/raw/literature/2604.21791v1/sections.json",
+  "messages": [
+    {
+      "role": "system",
+      "content": "仅根据用户提供的材料讨论 QKD。材料未提及的内容不要编造。"
+    },
+    {
+      "role": "user",
+      "content": "【附带材料】一篇 QKD 安全性证明参考书的概括：涵盖诱骗态、纠缠蒸馏表述、平滑熵与认证信道；适合研究生补齐证明工具箱。\n\n请用公众能理解的语言解释：这类「证明参考书」对普通读者有什么意义？"
+    },
+    {
+      "role": "assistant",
+      "content": "对普通读者，它的意义不在于立刻学会建光纤，而在于理解「量子通信安全性不是一句口号」。科学家需要在一套明确假设下证明：在给定攻击模型和设备缺陷模型里，密钥泄露概率可以被界定。\n\n这类书像「安全说明书的设计规范」：告诉工程师和研究者，哪些条件必须满足，证明才能成立。材料也提醒：细节证明要以定理为准，不能只看科普概括。\n\n局限：材料未评价具体商用 QKD 产品是否满足这些假设。"
+    }
+  ]
+}

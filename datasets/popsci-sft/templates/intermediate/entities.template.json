@@ -1,0 +1,11 @@
+{
+  "paper_stem": "EXAMPLE_STEM",
+  "terms": [
+    {
+      "id": "qkd",
+      "label_zh": "量子密钥分发",
+      "label_en": "Quantum Key Distribution",
+      "definition_zh": "利用量子力学原理使双方共享经典上安全的密钥。"
+    }
+  ]
+}

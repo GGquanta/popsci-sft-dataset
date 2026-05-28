@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "将微波光子学中的复用技术引入量子密钥分发，可在一点对多点场景并行分发多路密钥，或在点对点链路通过并行链路提升速率，并允许量子信道与经典信道共纤传输。", "evidence_spans": [{"doc": "1112.3439v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:3a4edc9896a54a5d"}]}

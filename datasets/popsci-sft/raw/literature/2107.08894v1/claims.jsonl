@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "依据熵积累定理，设备无关量子密钥分发的无条件安全性可归结为导出单轮冯诺依曼熵关于 Bell 线性泛函的权衡函数。", "evidence_spans": [{"doc": "2107.08894v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:047120acde41dba5"}]}

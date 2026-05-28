@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "发射端设备依赖性在量子密钥分发中长期存在却常被默认忽略。", "evidence_spans": [{"doc": "2604.25225v2", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:f66edc40a307a751"}]}

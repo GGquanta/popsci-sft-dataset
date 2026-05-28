@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "Bell 不等式用于认证量子关联并支撑设备无关量子密钥分发，但一般情景下枚举全部不等式等价于 Bell 多面体的面枚举，计算难度极高。", "evidence_spans": [{"doc": "2604.22859v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:088db36129d2b933"}]}

@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子密钥分发提供信息论安全密钥交换，但经典信道认证常依赖预共享密钥。", "evidence_spans": [{"doc": "2605.04650v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:1ef5fde54874d9f8"}]}

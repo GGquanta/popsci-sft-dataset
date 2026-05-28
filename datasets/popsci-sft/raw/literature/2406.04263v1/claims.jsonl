@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "连续变量测量设备无关量子密钥分发（continuous-variable measurement-device-independent QKD，CV-MDI-QKD）中，单光子扣除与位移常被指望改善性能。", "evidence_spans": [{"doc": "2406.04263v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:8db624f1efc2bdb0"}]}

@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "设备无关量子密钥分发在有限密钥长度下的安全性是实现层面的核心问题。", "evidence_spans": [{"doc": "2012.08714v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:5ad26d1403572acf"}]}

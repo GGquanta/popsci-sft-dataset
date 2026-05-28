@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "研究光子扣除与位移辅助的 CV-MDI-QKD 中光子扣除双模压缩相干（PSTMSC）等资源态，推导 Weigner 特征函数与协方差矩阵并得到密钥率表达式；优化参数后发现 PSTMSC 与光子扣除双模真空（PSTMSV）在若干设定下反而不及常规双模压缩真空（TMSV），即光子扣除与位移可能不可取。", "evidence_spans": [{"doc": "2406.04270v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:a58fda0010b1b84c"}]}

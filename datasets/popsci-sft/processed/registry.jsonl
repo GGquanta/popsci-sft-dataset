@@ -1,0 +1,30 @@
+{"sample_id": "lit-quantum-2604.21791v1-001", "source": "literature", "task_type": "structured_summary", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-002", "source": "literature", "task_type": "extract_key_claims", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-003", "source": "literature", "task_type": "term_glossary", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-004", "source": "literature", "task_type": "rewrite_popsci", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-005", "source": "literature", "task_type": "qa_grounded", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-006", "source": "literature", "task_type": "noise_filter", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-007", "source": "literature", "task_type": "citation_hint", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-008", "source": "literature", "task_type": "rewrite_student", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-009", "source": "literature", "task_type": "outline_hierarchy", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "lit-quantum-2604.21791v1-010", "source": "literature", "task_type": "structured_summary", "review_status": "draft", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "dist-quantum-conv-pilot-001-001", "source": "distill", "task_type": "dialogue_distill", "review_status": "draft", "split_group": "conv-pilot-001", "conversation_id": "conv-pilot-001", "grounded": false}
+{"sample_id": "dist-quantum-conv-pilot-001-002", "source": "distill", "task_type": "dialogue_distill", "review_status": "draft", "split_group": "conv-pilot-001", "conversation_id": "conv-pilot-001", "grounded": false}
+{"sample_id": "dist-quantum-conv-pilot-002-001", "source": "distill", "task_type": "dialogue_distill", "review_status": "draft", "split_group": "conv-pilot-002", "conversation_id": "conv-pilot-002", "grounded": true}
+{"sample_id": "dist-quantum-conv-pilot-003-001", "source": "distill", "task_type": "dialogue_distill", "review_status": "draft", "split_group": "conv-pilot-003", "conversation_id": "conv-pilot-003", "grounded": false}
+{"sample_id": "acc-quantum-2604.21791v1-001", "source": "accuracy", "task_type": "hallucination_correct", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"], "pair_id": "pair-pilot-001"}
+{"sample_id": "acc-quantum-2604.21791v1-002", "source": "accuracy", "task_type": "fact_verdict", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "acc-quantum-2604.21791v1-003", "source": "accuracy", "task_type": "error_spotting", "review_status": "human_pass", "split_group": "2604.21791v1", "paper_ids": ["2604.21791v1"]}
+{"sample_id": "eval-holdout-verdict-001", "source": "eval", "task_type": "fact_verdict", "review_status": "human_pass", "split_group": "eval-holdout-verdict-001"}
+{"sample_id": "eval-holdout-verdict-002", "source": "eval", "task_type": "fact_verdict", "review_status": "human_pass", "split_group": "eval-holdout-verdict-002"}
+{"sample_id": "eval-holdout-hallucorrect-001", "source": "eval", "task_type": "hallucination_correct", "review_status": "human_pass", "split_group": "eval-holdout-hallucorrect-001"}
+{"sample_id": "eval-holdout-hallucorrect-002", "source": "eval", "task_type": "hallucination_correct", "review_status": "human_pass", "split_group": "eval-holdout-hallucorrect-002"}
+{"sample_id": "eval-holdout-trap-001", "source": "eval", "task_type": "qa_grounded", "review_status": "human_pass", "split_group": "eval-holdout-trap-001"}
+{"sample_id": "eval-holdout-trap-002", "source": "eval", "task_type": "noise_filter", "review_status": "human_pass", "split_group": "eval-holdout-trap-002"}
+{"sample_id": "eval-holdout-grounded-001", "source": "eval", "task_type": "qa_grounded", "review_status": "human_pass", "split_group": "eval-holdout-grounded-001"}
+{"sample_id": "eval-holdout-grounded-002", "source": "eval", "task_type": "extract_key_claims", "review_status": "human_pass", "split_group": "eval-holdout-grounded-002"}
+{"sample_id": "eval-holdout-grounded-003", "source": "eval", "task_type": "qa_grounded", "review_status": "human_pass", "split_group": "eval-holdout-grounded-003"}
+{"sample_id": "eval-holdout-popsci-001", "source": "eval", "task_type": "rewrite_popsci", "review_status": "human_pass", "split_group": "eval-holdout-popsci-001"}
+{"sample_id": "eval-holdout-popsci-002", "source": "eval", "task_type": "rewrite_popsci", "review_status": "human_pass", "split_group": "eval-holdout-popsci-002"}
+{"sample_id": "eval-holdout-refusal-001", "source": "eval", "task_type": "qa_grounded", "review_status": "human_pass", "split_group": "eval-holdout-refusal-001"}
+{"sample_id": "eval-holdout-refusal-002", "source": "eval", "task_type": "qa_grounded", "review_status": "human_pass", "split_group": "eval-holdout-refusal-002"}

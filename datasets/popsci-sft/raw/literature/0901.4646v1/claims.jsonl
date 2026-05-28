@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子密钥分发可在信息论意义上对抗任意经典计算能力乃至量子计算攻击；本文汇报在约 25 km 单模光纤上的实验结果，包括原始密钥率与量子比特误码率（Quantum Bit Error Rate，QBER），并在增强型 BB84 协议框架下讨论大规模 QKD 网络集成构想。", "evidence_spans": [{"doc": "0901.4646v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:3768ac4e4019fc6a"}]}

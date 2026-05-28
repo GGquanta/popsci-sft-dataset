@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子密码利用量子物理原理实现信息安全处理；量子密钥分发在无信任信道假设下分发密钥是其典型任务。", "evidence_spans": [{"doc": "2102.00021v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:bfe9010e2d3b1228"}]}

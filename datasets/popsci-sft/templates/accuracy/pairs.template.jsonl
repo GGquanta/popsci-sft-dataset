@@ -1,0 +1,1 @@
+{"pair_id": "pair-EXAMPLE-001", "paper_ids": ["2604.21791v1"], "error_types": ["fabricated_number", "overgeneralization"], "material": "（封闭上下文：sections 或 summary 节选）", "before": "（含错误的 assistant 草稿，用于 hallucination_correct / contrastive_revision）", "after": "（经双审确认的正确稿，可选预填）", "source_sample_id": "lit-quantum-2604.21791v1-004"}

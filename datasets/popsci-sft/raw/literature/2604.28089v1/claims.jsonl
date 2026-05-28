@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子密钥分发理论上具备信息论安全，但制备—测量 BB84 配合诱骗态仍面临源端侧信道威胁。", "evidence_spans": [{"doc": "2604.28089v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:751dc71e0c3f7794"}]}

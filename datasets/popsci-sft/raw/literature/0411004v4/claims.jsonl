@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子密钥分发（Quantum Key Distribution，QKD）实验已在商用电信光纤上实现超过约 150 km 的传输，但现实器件不完美导致既有实验原则上不安全。", "evidence_spans": [{"doc": "0411004v4", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:63c91a9169fa6d08"}]}

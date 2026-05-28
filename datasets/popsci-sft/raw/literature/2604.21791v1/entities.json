@@ -1,0 +1,29 @@
+{
+  "paper_stem": "2604.21791v1",
+  "terms": [
+    {
+      "id": "qkd",
+      "label_zh": "量子密钥分发",
+      "label_en": "Quantum Key Distribution",
+      "definition_zh": "利用量子态传输使双方共享经典上安全的密钥。"
+    },
+    {
+      "id": "decoy_state",
+      "label_zh": "诱骗态",
+      "label_en": "decoy state",
+      "definition_zh": "用于对抗光子数分离等攻击的脉冲强度控制方法。"
+    },
+    {
+      "id": "entanglement_distillation",
+      "label_zh": "纠缠蒸馏",
+      "label_en": "entanglement distillation",
+      "definition_zh": "从若干纠缠对中提取少量高纯度纠缠对的协议表述。"
+    },
+    {
+      "id": "smooth_min_entropy",
+      "label_zh": "平滑最小熵",
+      "label_en": "smooth min-entropy",
+      "definition_zh": "有限密钥安全性证明中常用的熵度量框架之一。"
+    }
+  ]
+}

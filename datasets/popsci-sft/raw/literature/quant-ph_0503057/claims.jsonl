@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "模拟量子密钥分发实验装置并提出流程改进；引入结合 GLLP 与诱骗态思想的数据后处理协议（纠错与隐私放大），主要通过调节光源功率实现诱骗脉冲。", "evidence_spans": [{"doc": "quant-ph_0503057", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:1686252d7db8145a"}]}

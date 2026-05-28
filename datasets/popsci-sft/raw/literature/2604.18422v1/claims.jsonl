@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "集成光子学被认为有利于量子密钥分发规模化，但片上器件的实现安全性研究不足。", "evidence_spans": [{"doc": "2604.18422v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:6156ebc8af188764"}]}

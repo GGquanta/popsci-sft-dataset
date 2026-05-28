@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "设备无关量子密钥分发依赖 Bell 违背提供安全性，但对噪声高度敏感。", "evidence_spans": [{"doc": "2604.22232v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:7dea6d3b17517941"}]}

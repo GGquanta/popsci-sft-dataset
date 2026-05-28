@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/guoguangquantum/popsci-sft/sample.schema.json",
+  "title": "PopSciSFTSample",
+  "type": "object",
+  "required": [
+    "id",
+    "source",
+    "domain",
+    "task_type",
+    "audience_level",
+    "messages",
+    "metadata"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 8,
+      "pattern": "^(lit|dist|eval|acc)-"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["literature", "distill", "eval", "accuracy"]
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 2
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "extract_key_claims",
+        "structured_summary",
+        "term_glossary",
+        "outline_hierarchy",
+        "compare_methods",
+        "rewrite_popsci",
+        "rewrite_student",
+        "qa_grounded",
+        "noise_filter",
+        "citation_hint",
+        "multi_doc_merge",
+        "dialogue_distill",
+        "hallucination_correct",
+        "fact_verdict",
+        "error_spotting",
+        "contrastive_revision"
+      ]
+    },
+    "audience_level": {
+      "type": "string",
+      "enum": ["public", "student", "engineer"]
+    },
+    "split_group": {
+      "type": "string",
+      "minLength": 1
+    },
+    "messages": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["role", "content"],
+        "additionalProperties": false,
+        "properties": {
+          "role": {
+            "type": "string",
+            "enum": ["system", "user", "assistant"]
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["review_status", "lang", "schema_version"],
+      "properties": {
+        "paper_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "conversation_id": { "type": "string" },
+        "evidence_spans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "doc": { "type": "string" },
+              "section": { "type": "string" },
+              "para_id": { "type": "string" },
+              "quote_hash": { "type": "string" }
+            }
+          }
+        },
+        "teacher_model": { "type": "string" },
+        "review_status": {
+          "type": "string",
+          "enum": ["draft", "human_pass", "rejected"]
+        },
+        "reject_reason": {
+          "type": "string",
+          "enum": [
+            "E_NO_EVIDENCE",
+            "E_HALLUCINATION",
+            "E_TERM_DRIFT",
+            "E_COPYRIGHT",
+            "E_OFF_TOPIC",
+            "E_META_NOISE",
+            "E_INCOMPLETE",
+            "E_OTHER"
+          ]
+        },
+        "lang": { "type": "string" },
+        "schema_version": { "type": "string" },
+        "reasoning": { "type": "string" },
+        "error_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "fabricated_number",
+              "misattributed_claim",
+              "overgeneralization",
+              "term_confusion",
+              "false_causality",
+              "scope_overflow"
+            ]
+          }
+        },
+        "pair_id": { "type": "string" },
+        "source_sample_id": { "type": "string" },
+        "grounded": { "type": "boolean" },
+        "material_type": {
+          "type": "string",
+          "enum": ["full", "brief", "none"]
+        },
+        "material_version": { "type": "string" },
+        "degradation_source": {
+          "type": "string",
+          "enum": ["synthetic", "real_revision", "manual_trap", "adversarial"]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "被动源离散变量量子密钥分发旨在消除源侧可调调制带来的侧信道，但常伴随筛选损耗与额外量子误差。", "evidence_spans": [{"doc": "2212.01876v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:1280d18c80ea8d0c"}]}

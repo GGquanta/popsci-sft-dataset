@@ -1,0 +1,18 @@
+{
+  "paper_stem": "2604.22232v1",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "section_id": "abstract",
+      "title": "摘要",
+      "para_id": "p1",
+      "text": "设备无关量子密钥分发依赖 Bell 违背提供安全性，但对噪声高度敏感。本文数值研究噪声对 Clauser–Horne–Shimony–Holt（CHSH）值的影响，并评估 Cascade 纠错在经典后处理中的效果：噪声削弱非局域关联强度，但 Cascade 可降低误码率且多数纠错在前几轮完成。"
+    },
+    {
+      "section_id": "body",
+      "title": "全文概括",
+      "para_id": "p2",
+      "text": "论文强调经典后处理与量子层漏洞闭合同等重要。仿真设定需对照真实协议的纠错码选择与泄漏模型。对实验团队在有限样本下理解误码累积效应具有直观价值。"
+    }
+  ]
+}

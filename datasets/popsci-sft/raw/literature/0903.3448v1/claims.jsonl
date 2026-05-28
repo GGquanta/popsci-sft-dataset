@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "针对「Quantum Key Distribution with Classical Bob」类协议，本文给出频移攻击（frequency-shift attack）评论，指出该实际攻击亦应在其他双向量子密钥分发协议的安全讨论中予以考虑。", "evidence_spans": [{"doc": "0903.3448v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:f52a33053beefad8"}]}

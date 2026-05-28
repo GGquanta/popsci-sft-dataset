@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "基于薄膜铌酸锂平台研制集成量子接收机，支持对 time-bin 编码量子态的电光高速操控；展示 Bell 不等式违背与光纤链路中纠缠型量子密钥分发，在 12 小时连续运行下给出超过约 25 kbit/s 的有限规模安全密钥率。", "evidence_spans": [{"doc": "2604.16695v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:97f044fc0b526a38"}]}

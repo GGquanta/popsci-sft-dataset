@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子密钥分发可提供信息论安全，但现实器件缺陷会引入新型攻击面。", "evidence_spans": [{"doc": "2109.14600v2", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:ee58b09fbddddb79"}]}

@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "本文将量子密钥分发与系统化极化编码（systematic polar coding）结合，提出基于系统化极化码的 QKD 框架；在有限规模与低误码信道假设下，宣称密钥率高于标准 BB84 及其高效版本 eBB84。", "evidence_spans": [{"doc": "2511.18818v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:4bfe6aeed40e1315"}]}

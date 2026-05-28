@@ -1,0 +1,18 @@
+{
+  "paper_stem": "0505089v1",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "section_id": "abstract",
+      "title": "摘要",
+      "para_id": "p1",
+      "text": "引入可信量子中继（trusted quantum relay），使多条量子密钥分发链路拼接成网络的「基本腿」。方案借助熟知的截获—重发窃听思路构造中继，可扩展至多用户场景且不要求纠缠资源。"
+    },
+    {
+      "section_id": "body",
+      "title": "全文概括",
+      "para_id": "p2",
+      "text": "文稿从网络视角讨论如何以中继节点延伸点对点 QKD 距离与连通度，强调中继需被合法方信任这一前提。在无纠缠条件下通过中继完成密钥接力式分发，属于早期量子网络架构设想之一。阅读时需结合后续测量设备无关（measurement-device-independent）与中继安全性文献，以区分「可信」与「不可信」节点的安全边界。"
+    }
+  ]
+}

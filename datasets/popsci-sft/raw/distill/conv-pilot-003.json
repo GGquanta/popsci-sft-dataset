@@ -1,0 +1,22 @@
+{
+  "conversation_id": "conv-pilot-003",
+  "teacher_model": "claude-sonnet-pilot-example",
+  "audience_level": "student",
+  "domain": "quantum",
+  "temperature": 0.5,
+  "prompt_id": "pb-v1-025",
+  "messages": [
+    {
+      "role": "system",
+      "content": "科普讲解，保留术语英文全称首次标注。"
+    },
+    {
+      "role": "user",
+      "content": "讨论「量子计算将立刻破解所有密码」这类说法为何容易误导。"
+    },
+    {
+      "role": "assistant",
+      "content": "这类说法混淆了三件事：量子算法能力、现有系统迁移进度、以及威胁模型的时间尺度。\n\n1. Shor 算法对 RSA/ECC 等基于特定数学问题的公钥体系构成长期威胁，但实现大规模容错量子计算机仍面临巨大工程挑战，时间线高度不确定。\n2. 对称密码（如 AES）受影响较小，可通过加倍密钥长度缓解 Grover 搜索带来的增益。\n3. 业界已在推进后量子密码（Post-Quantum Cryptography，PQC）标准化与迁移，并非等待「被破解那天」才行动。\n\n局限：具体威胁时间线依赖硬件进展与攻击面定义，不宜给出看似精确的「几年内必破」断言。"
+    }
+  ]
+}

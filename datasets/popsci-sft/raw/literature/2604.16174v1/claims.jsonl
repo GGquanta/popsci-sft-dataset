@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子协议需要经典信令配合；当经典信号传播快于量子信号时，可突破标准速率—损耗界限。", "evidence_spans": [{"doc": "2604.16174v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:fddd36549d395ff8"}]}

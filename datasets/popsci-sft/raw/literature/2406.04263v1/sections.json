@@ -1,0 +1,18 @@
+{
+  "paper_stem": "2406.04263v1",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "section_id": "abstract",
+      "title": "摘要",
+      "para_id": "p1",
+      "text": "连续变量测量设备无关量子密钥分发（continuous-variable measurement-device-independent QKD，CV-MDI-QKD）中，单光子扣除与位移常被指望改善性能。本文通过密钥率优化表明：在所考虑模型下单光子扣除未必改善损耗容忍；位移亦未必带来增益，从而呼吁重新审视非高斯操作在若干协议中的效用。"
+    },
+    {
+      "section_id": "body",
+      "title": "全文概括",
+      "para_id": "p2",
+      "text": "与同团队姊妹稿（位移辅助光子扣除参数优化）一致，论文对「非高斯即更好」的直觉提出反例。方法依赖高斯假设与具体攻击类（文中给出明确假设）。对 CV-MDI 线路设计与资源态选择具有直接的负面指引意义。"
+    }
+  ]
+}

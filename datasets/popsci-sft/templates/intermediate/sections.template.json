@@ -1,0 +1,18 @@
+{
+  "paper_stem": "EXAMPLE_STEM",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "section_id": "abstract",
+      "title": "摘要",
+      "para_id": "p1",
+      "text": "（从 Markdown 全文抽取的摘要段落）"
+    },
+    {
+      "section_id": "intro",
+      "title": "引言",
+      "para_id": "p2",
+      "text": "（引言首段）"
+    }
+  ]
+}

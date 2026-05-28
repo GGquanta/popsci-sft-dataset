@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "在弱相干光源与小信道透射率条件下，光子数分割攻击可使协议实质上不安全。", "evidence_spans": [{"doc": "quant-ph_0410075", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:cca80c45f4c8f20c"}]}

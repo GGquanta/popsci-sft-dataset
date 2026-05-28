@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "若干设备无关协议的速率可归结为对某类量子态条件冯诺依曼熵的优化下界，涵盖量子密钥分发与随机性扩展等任务。", "evidence_spans": [{"doc": "2106.13692v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:b611e3096256b93f"}]}

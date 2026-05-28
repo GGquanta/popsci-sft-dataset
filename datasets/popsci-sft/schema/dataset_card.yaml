@@ -1,0 +1,61 @@
+---
+language:
+  - zh
+license: mit
+task_categories:
+  - text-generation
+tags:
+  - science-popularization
+  - stem
+  - supervised-fine-tuning
+  - literature-grounded
+size_categories:
+  - 10K<n<100K
+---
+
+# popsci-sft
+
+## 数据集描述
+
+面向科普场景、侧重知识提取与信息提炼的中文 STEM 监督微调（SFT）数据集。数据由**三轨**构建：
+
+- **轨 A（literature）**：科研文献结构化中间层 → 封闭上下文指令；
+- **轨 B（distill）**：API 前沿模型对话蒸馏（材料伴读 ≥45%）；
+- **轨 C（accuracy）**：幻觉修正、事实裁决与错句标注（`error_types`）。
+
+**规模（v1.2.0）：** 8 周首版。**基准档** **4.5 万–5.5 万条** `human_pass`；**冲刺档** **6 万–8 万条**。轨 A 约 **0.5 万–0.7 万**（180–200 篇 × 25–35 条/篇）。
+
+## 数据字段
+
+| 字段 | 类型 | 说明 |
+| --- | --- | --- |
+| `id` | string | 全局唯一（`lit-` / `dist-` / `acc-` / `eval-`） |
+| `source` | string | `literature` / `distill` / `accuracy` / `eval` |
+| `domain` | string | `quantum` / `energy` / `information` 等 |
+| `task_type` | string | 任务类型，共 **16** 类 |
+| `audience_level` | string | `public` / `student` / `engineer` |
+| `messages` | list | Chat 格式 |
+| `metadata` | dict | 证据锚点、`grounded`、`review_status` 等 |
+| `split_group` | string | 划分分组键 |
+
+## 使用方式
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("json", data_files="processed/train.jsonl", split="train")
+```
+
+训练时仅对 `assistant` 计算损失；按 `task_type` 分层采样（单一类型 ≤25%）。
+
+## 构建规范
+
+详见 `tech-plans/科普模型训练数据集构建计划.md`（v1.2.0）及本目录 `docs/`、`scripts/`。
+
+## 引用
+
+请注明版本 tag（如 `popsci-sft-v1.0.0`）及构建文档路径。
+
+## 免责声明
+
+本数据集用于辅助科普与信息提炼，不替代同行评议与原创研究判断。

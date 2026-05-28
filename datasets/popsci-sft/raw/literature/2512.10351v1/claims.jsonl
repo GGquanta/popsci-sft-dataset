@@ -1,0 +1,1 @@
+{"claim_id": "c1", "text": "量子密钥分发系统希望在尽量少用量子比特与经典比特的前提下生成尽可能多的密钥比特。", "evidence_spans": [{"doc": "2512.10351v1", "section": "abstract", "para_id": "p1", "quote_hash": "sha256:20e9bc5d9c038cdd"}]}
